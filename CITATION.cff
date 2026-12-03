@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this catalog, please cite it as below."
+title: "Morocco Education Archive: an open catalog of official publications on education in Morocco"
+type: dataset
+authors:
+  - family-names: Dahbi
+    given-names: Mariam
+repository-code: "https://github.com/mariamdahbi/morocco-education-archive"
+license: CC0-1.0
+keywords:
+  - Morocco
+  - education
+  - education policy
+  - official documentation
+  - open access
