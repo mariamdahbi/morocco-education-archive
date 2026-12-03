@@ -18,7 +18,7 @@ UTF-8 encoding, comma-separated. Fields marked **(required)** must be filled in.
 | `availability` **(required)** | Whether the document can be found | `online`, `offline`, `to_locate`, `pdf_not_released` |
 | `legal_status` **(required)** | See `RIGHTS-AND-TAKEDOWN-POLICY.md` | `official_text`, `institutional_publication` |
 | `official_url` | Link on the institution's website | URL `https://…` |
-| `archive_url` | Archived copy (Wayback Machine) | URL `https://web.archive.org/…` |
+| `archive_url` | Archived or preserved copy: Wayback Machine, or a trusted repository such as UNESCO IIEP Planipolis | URL `https://…` |
 | `zenodo_doi` | DOI of the copy deposited on Zenodo | `10.5281/zenodo.NNNN` |
 | `sha256` | Fingerprint of the deposited file | 64 lowercase hexadecimal characters |
 | `related_to` | Other versions (language, edition) | `id`s separated by `;` |
