@@ -1,0 +1,21 @@
+name: Report a broken link
+description: A link in the catalog no longer works
+title: "[Broken link] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Document identifier (id column)
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link that no longer works
+    validations:
+      required: true
+  - type: input
+    id: new_link
+    attributes:
+      label: New link, if you found one
