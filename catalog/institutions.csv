@@ -1,0 +1,44 @@
+id,official_name,name_ar,category,status,phase,website,notes
+CSEFRS,"Conseil Supérieur de l'Éducation, de la Formation et de la Recherche Scientifique",المجلس الأعلى للتربية والتكوين والبحث العلمي,constitutional_body,active,1,csefrs.ma,
+INE,Instance Nationale d'Évaluation (CSEFRS),الهيئة الوطنية للتقييم,evaluation_body,active,1,csefrs.ma,
+MEN,"Ministère de l'Éducation nationale, du Préscolaire, de la Formation professionnelle et de la Qualification",,ministry,active,1,men.gov.ma,Name since October 2026
+MEN-DSSP,"Direction de la Stratégie, des Statistiques et de la Planification (MEN)",,ministry_unit,to_verify,1,men.gov.ma,
+MEN-CNEE,Centre National des Examens et de l'Évaluation (MEN),المركز الوطني للتقويم والامتحانات,ministry_unit,active,1,men.gov.ma,
+MEN-DC,Direction des Curricula (MEN),مديرية المناهج,ministry_unit,active,1,men.gov.ma,
+MEN-LABEL,Centre National du Label de Qualité des Établissements d'Éducation et d'Enseignement,,ministry_unit,active,1,,Director appointed July 2026
+MEN-CNIPE,Centre National des Innovations Pédagogiques et de l'Expérimentation,,ministry_unit,to_verify,1,,
+AREF,Académies Régionales d'Éducation et de Formation (12),الأكاديميات الجهوية للتربية والتكوين,regional_body,active,1,,Specify the region in document notes
+CRMEF,Centres Régionaux des Métiers de l'Éducation et de la Formation,المراكز الجهوية لمهن التربية والتكوين,teacher_education,active,1,,
+FMPS,Fondation Marocaine du Préscolaire,المؤسسة المغربية للنهوض بالتعليم الأولي,foundation,active,1,,
+FM6E,Fondation Mohammed VI de Promotion des Œuvres Sociales de l'Éducation-Formation,,foundation,active,1,,
+IRCAM,Institut Royal de la Culture Amazighe,المعهد الملكي للثقافة الأمازيغية,royal_institute,active,1,ircam.ma,
+CNLCM,Conseil National des Langues et de la Culture Marocaine,المجلس الوطني للغات والثقافة المغربية,constitutional_body,to_verify,1,,
+ONDH,Observatoire National du Développement Humain,المرصد الوطني للتنمية البشرية,observatory,active,1,ondh.ma,Website unreachable on 3 Dec 2026; use the Wayback Machine
+HCP,Haut-Commissariat au Plan,المندوبية السامية للتخطيط,statistical_agency,active,1,hcp.ma,
+CESE,"Conseil Économique, Social et Environnemental",المجلس الاقتصادي والاجتماعي والبيئي,constitutional_body,active,1,cese.ma,
+COUR-COMPTES,Cour des Comptes,المجلس الأعلى للحسابات,audit_body,active,1,courdescomptes.ma,
+IRES,Institut Royal des Études Stratégiques,المعهد الملكي للدراسات الاستراتيجية,think_tank,active,1,ires.ma,
+SGG,Secrétariat Général du Gouvernement (Bulletin officiel),الأمانة العامة للحكومة,legal,active,1,sgg.gov.ma,
+PARLEMENT,"Parlement (Chambre des Représentants, Chambre des Conseillers)",البرلمان,legislature,active,1,chambredesrepresentants.ma,
+MEF,"Ministère de l'Économie et des Finances (DEPF, Budget)",,ministry,active,1,finances.gov.ma,
+INDH,Initiative Nationale pour le Développement Humain,المبادرة الوطنية للتنمية البشرية,program,active,1,indh.ma,
+CABINET-ROYAL,Discours et messages royaux,,policy_framing,active,1,maroc.ma,
+MFDSE,"Ministère de la Famille, du Développement social et de l'Égalité",,ministry,active,1,,Name since October 2026
+MJCS,"Ministère de la Jeunesse, de la Culture et des Sports",,ministry,active,1,,Name since October 2026
+HABOUS,Ministère des Habous et des Affaires islamiques (enseignement traditionnel),وزارة الأوقاف والشؤون الإسلامية,ministry,active,1,habous.gov.ma,
+ONDE,Observatoire National des Droits de l'Enfant,المرصد الوطني لحقوق الطفل,observatory,active,1,,
+CNDH,Conseil National des Droits de l'Homme,المجلس الوطني لحقوق الإنسان,constitutional_body,active,1,,
+ACADEMIE-ROYAUME,Académie du Royaume du Maroc,أكاديمية المملكة المغربية,academy,active,1,alacademia.org.ma,"Selective collection: session proceedings and study days on education, translation and languages"
+CSE,Conseil Supérieur de l'Enseignement (2006-2014),المجلس الأعلى للتعليم,defunct_body,defunct,1,,Replaced by CSEFRS
+COSEF,Commission Spéciale Éducation-Formation,اللجنة الخاصة للتربية والتكوين,defunct_body,defunct,1,,
+MEN-PU,Programme d'urgence 2009-2012 (MEN),البرنامج الاستعجالي,defunct_program,defunct,1,,
+CSMD,Commission Spéciale sur le Modèle de Développement (2019-2021),اللجنة الخاصة بالنموذج التنموي,defunct_body,defunct,1,csmd.ma,
+GENIE,Programme GENIE (TIC dans l'éducation),,defunct_program,to_verify,1,,
+MESRSI,"Ministère de l'Enseignement supérieur, de la Recherche scientifique et de l'Innovation",وزارة التعليم العالي والبحث العلمي والابتكار,ministry,active,2,enssup.gov.ma,
+ANEAQ,Agence Nationale d'Évaluation et d'Assurance Qualité de l'Enseignement supérieur et de la Recherche scientifique,,agency,active,2,aneaq.ma,
+CNRST,Centre National pour la Recherche Scientifique et Technique,المركز الوطني للبحث العلمي والتقني,agency,active,2,cnrst.ma,
+ONOUSC,"Office National des Œuvres Universitaires, Sociales et Culturelles",,agency,active,2,onousc.ma,
+OFPPT,Office de la Formation Professionnelle et de la Promotion du Travail,,agency,active,2,ofppt.ma,
+DFP,Ex-Département de la Formation professionnelle,,merged_department,merged,2,,Merged into MEN in October 2026 (to verify)
+ANLCA,Agence Nationale de Lutte contre l'Analphabétisme,الوكالة الوطنية لمحاربة الأمية,agency,active,2,,
+SEAENF,Secrétariat d'État chargé de l'Alphabétisation et de l'Éducation non formelle,,defunct_body,defunct,2,,
