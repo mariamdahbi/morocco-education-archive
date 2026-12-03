@@ -1,0 +1,26 @@
+name: Takedown request
+description: Ask for a document or copy to be removed (institution or rights holder)
+title: "[Takedown] "
+labels: ["takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: The procedure is described in RIGHTS-AND-TAKEDOWN-POLICY.md. Access to the copy concerned is suspended while the request is reviewed.
+  - type: input
+    id: id
+    attributes:
+      label: Document identifier (id column)
+    validations:
+      required: true
+  - type: input
+    id: requester
+    attributes:
+      label: Institution or capacity of the requester
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for the request
+    validations:
+      required: true
