@@ -1,0 +1,44 @@
+name: Propose a document
+description: Report an official document to add to the catalog
+title: "[Document] "
+labels: ["new-document"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Document title
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: Authoring institution
+      description: For example CSEFRS, MEN, AREF Rabat-Salé-Kénitra, HCP
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year of publication
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level(s) of education
+      multiple: true
+      options: [Preschool, Primary, Lower secondary, Upper secondary, Cross-cutting, Higher education, Vocational training, Literacy]
+  - type: input
+    id: link
+    attributes:
+      label: Official or archived link
+      description: Leave empty if the document is no longer online
+  - type: dropdown
+    id: copy
+    attributes:
+      label: Do you have a copy of the file?
+      options: ["Yes", "No"]
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
