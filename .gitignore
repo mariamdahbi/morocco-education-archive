@@ -1,0 +1,7 @@
+# Document files are deposited on Zenodo, not in Git
+*.pdf
+*.doc
+*.docx
+*.zip
+.DS_Store
+__pycache__/
